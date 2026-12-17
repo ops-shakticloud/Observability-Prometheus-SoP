@@ -40,7 +40,7 @@ kubectl get pods -n monitoring
 
 Edit the `prometheus-grafana` service: set the type to `NodePort`, add a `nodePort` field in the `ports` section, and set `clusterIP` to the IP of a master node (NATed with a public IP).
 
-<img width="940" height="82" alt="edit grafana service" src="https://github.com/user-attachments/assets/02ee40ac-34a8-482d-b55a-79f72e7e9d25" />
+<img width="1736" height="137" alt="image" src="https://github.com/user-attachments/assets/60b14c43-c4c0-40e4-af90-d360dbb61b78" />
 
 <img width="899" height="656" alt="grafana service yaml" src="https://github.com/user-attachments/assets/d3c7cb8a-95a4-4b41-8b7d-2b3c1732958f" />
 
